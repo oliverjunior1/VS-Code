@@ -18,3 +18,6 @@ VALUES
     ('Joaquim', 30, 'Python'),
     ('Maria', 25, 'Java'),
     ('Carlos', 28, 'C#');
+
+-- 5. Consultar todos os alunos
+SELECT * FROM alunos;
