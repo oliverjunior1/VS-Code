@@ -12,3 +12,9 @@ CREATE TABLE IF NOT EXISTS alunos (
     curso VARCHAR(100)
 );
 
+-- 4. Inserir os alunos
+INSERT INTO alunos (nome, idade, curso)
+VALUES
+    ('Joaquim', 30, 'Python'),
+    ('Maria', 25, 'Java'),
+    ('Carlos', 28, 'C#');
