@@ -17,7 +17,17 @@ INSERT INTO alunos (nome, idade, curso)
 VALUES
     ('Joaquim', 30, 'Python'),
     ('Maria', 25, 'Java'),
-    ('Carlos', 28, 'C#');
+    ('Carlos', 28, 'C#'),
+    -- Adicione um aluno chamado Pedro, de 22 anos, matriculado em Javascript.
+    ('Pedro', 22, 'Javascript');
 
 -- 5. Consultar todos os alunos
 SELECT * FROM alunos;
+
+-- Consulte somente os alunos matriculados em Python
+SELECT * FROM alunos
+WHERE curso = 'Python';
+
+-- Consulte os alunos com idade superior a 25 anos.
+SELECT * FROM alunos
+WHERE idade > 25;
