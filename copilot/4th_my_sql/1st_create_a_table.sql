@@ -1,4 +1,4 @@
--- 1. Criar o banco de dados
+/* -- 1. Criar o banco de dados
 CREATE DATABASE IF NOT EXISTS escola_programacao;
 
 -- 2. Selecionar o banco de dados
@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS alunos (
     nome VARCHAR(100),
     idade INT,
     curso VARCHAR(100)
-);
+); */
 
 -- 4. Inserir os alunos
 INSERT INTO alunos (nome, idade, curso)
