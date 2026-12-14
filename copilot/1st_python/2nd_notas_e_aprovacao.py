@@ -10,3 +10,11 @@ def verificar_aprovacao():
         print("Reprovado")
 
 verificar_aprovacao()
+
+# Utilizar if e else para verificar cada nota.
+for nota in notas_lista:
+    if nota >= 7:
+        print(f"{nota}: Aprovado")
+    else:
+        print(f"{nota}: Reprovado")
+
