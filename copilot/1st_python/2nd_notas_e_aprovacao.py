@@ -18,3 +18,18 @@ for nota in notas_lista:
     else:
         print(f"{nota}: Reprovado")
 
+# Utilizar o laço for para percorrer a lista.
+for nota in notas_lista:
+    if nota >= 7:
+        print(f"{nota}: Aprovado")
+    else:
+        print(f"{nota}: Reprovado")
+
+# Exibir a nota e a situação (Aprovado ou Reprovado) de cada aluno.
+
+# Contar quantos alunos foram aprovados.
+aprovados = 0
+for nota in notas_lista:
+    if nota >= 7:
+        aprovados += 1
+print(f"Quantidade de alunos aprovados: {aprovados}")
