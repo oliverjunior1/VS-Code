@@ -26,7 +26,10 @@ for nota in notas_lista:
         print(f"{nota}: Reprovado")
 
 # Exibir a nota e a situação (Aprovado ou Reprovado) de cada aluno.
-
+print("Notas e situação dos alunos:")
+for nota in notas_lista:
+    situacao = "Aprovado" if nota >= 7 else "Reprovado"
+    print(f"Nota: {nota}, Situação: {situacao}")
 # Contar quantos alunos foram aprovados.
 aprovados = 0
 for nota in notas_lista:
