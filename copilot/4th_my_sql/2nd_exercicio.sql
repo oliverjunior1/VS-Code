@@ -15,10 +15,10 @@ VALUES
 ('Monitor', 'Informática', 4, 1200.00),
 ('Headset', 'Acessorios', 6, 250.00); */
 
-  SELECT * FROM vendas;
+SELECT * FROM vendas;
 
-  SELECT * FROM vendas
-  WHERE quantidade > 5;
+SELECT * FROM vendas
+WHERE quantidade > 5;
 
 SELECT * FROM vendas
 ORDER BY valor_unitario DESC;
