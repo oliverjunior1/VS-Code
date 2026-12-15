@@ -22,3 +22,7 @@ WHERE quantidade > 5;
 
 SELECT * FROM vendas
 ORDER BY valor_unitario DESC;
+
+SELECT categoria, SUM(quantidade) AS total_quantidade
+FROM vendas
+GROUP BY categoria;
