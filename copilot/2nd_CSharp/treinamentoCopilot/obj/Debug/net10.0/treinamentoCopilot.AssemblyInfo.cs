@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("treinamentoCopilot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de7f2ff956c5533f4abac0ae120f7177c3fb7d9a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d8410d515ad178b1521ecd827bd4bfa66b41e0a2")]
 [assembly: System.Reflection.AssemblyProductAttribute("treinamentoCopilot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("treinamentoCopilot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
