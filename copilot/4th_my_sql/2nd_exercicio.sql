@@ -19,3 +19,6 @@ VALUES
 
   SELECT * FROM vendas
   WHERE quantidade > 5;
+
+SELECT * FROM vendas
+ORDER BY valor_unitario DESC;
