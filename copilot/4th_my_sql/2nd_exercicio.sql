@@ -16,3 +16,6 @@ VALUES
 ('Headset', 'Acessorios', 6, 250.00); */
 
   SELECT * FROM vendas;
+
+  SELECT * FROM vendas
+  WHERE quantidade > 5;
