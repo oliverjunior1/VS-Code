@@ -5,7 +5,7 @@
     "plaintext": false,
     "markdown": false,
     "scminput": false,
-    "python": false,
-    "javascript": true
+    "javascript": true,
+    "python": false
   }
 }
