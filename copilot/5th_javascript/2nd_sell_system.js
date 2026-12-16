@@ -4,4 +4,5 @@ const produtos = [
     {nome:'Teclado', preco:150, quantidade: 8},
     {nome:'Monitor', preco:1200, quantidade: 4},
     {nome:'Headset', preco:250, quantidade: 6}
-];
+]
+
