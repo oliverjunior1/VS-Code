@@ -1,32 +1,36 @@
 import random
 
 def mega():
-    x = sorted(random.sample(range(1,61),6))
-    print(x)
-    return x
+    numeros = random.sample(range(1, 61), 6)
+    numeros.sort()
+    print(numeros) 
 
-def facil():
-    x = sorted(random.sample(range(1,26),15))
-    print(x)
-    return x
 
-def luck_day():
-    months = random.choice(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'])
-    x = sorted(random.sample(range(1,37),7))
-    print(months, x)
-    return months, x
+def lotofacil():
+    numeros = random.sample(range(1, 26), 15)
+    numeros.sort()
+    print(numeros) 
+
+def luckday():
+    months = ['jan', 'fev', 'mar', 'abr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']
+    numeros = random.sample(range(1, 38), 7)
+    months_sorted = random.choice(months)
+    numeros.sort()
+    print(numeros, months_sorted)
 
 while True:
-    choice = int(input('Put 1 to megasena, 2 to lotofacil, 3 to luckday and 4 to exit: '))
-    match choice:
+    option = int(input("Tip 1 to mega, 2 to lotofacil, 3 to luckday and 4 to exit."))
+    match option:
         case 1:
             mega()
         case 2:
-            facil()
+            lotofacil()
         case 3:
-            luck_day()
+            luckday()
         case 4:
             break
+
+
 
 
 
