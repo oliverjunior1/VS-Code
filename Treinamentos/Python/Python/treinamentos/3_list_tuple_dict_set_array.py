@@ -1,16 +1,15 @@
 import pandas as pd
+a = [1,2,3]
+print(type(a), "list")
 
-a = [1,2,3,4]
-print(type(a))
+b = (1,2,3)
+print(type(b), "tuple")
 
-b = (1,2,3,4)
-print(type(b))
+c = {1,2,3}
+print(type(c), "")
 
-c = {'a':1, 'b':2, 'c':3}
-print(type(c))
+d = {'a':1, 'b':2}
+print(type(d), "dict")
 
-d = {1,2,3,4}
-print(type(d))
-
-e = pd.array([1,2,3,4])
-print(type(e))
+e = pd.array(1,2,3)
+print(type(e), 'array')
