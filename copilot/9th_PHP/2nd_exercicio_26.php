@@ -1,4 +1,5 @@
 <?php
+// 1. Lista de produtos
 $produtos = [
     ["Nome"=>"Notebook", "preco"=>3500, "quantidade"=>5],
     ["Nome"=>"Mouse", "preco"=>80, "quantidade"=>10],
@@ -7,4 +8,11 @@ $produtos = [
     ["Nome"=>"Headset", "preco"=>250, "quantidade"=>6]
 
 ];
+
+// 2. Função para calcular o faturamento
+function calcularFaturamento($preco, $quantidade) {
+    return $preco * $quantidade;
+}
+
+
 ?>
