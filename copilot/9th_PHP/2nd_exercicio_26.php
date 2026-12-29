@@ -14,5 +14,11 @@ function calcularFaturamento($preco, $quantidade) {
     return $preco * $quantidade;
 }
 
+// 3. Variáveis de controle
+$faturamentoTotal = 0;
+$quantidadeTotal = 0;
+$maiorFaturamento = 0;
+$produtoMaiorFaturamento = "";
+
 
 ?>
