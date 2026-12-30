@@ -20,5 +20,26 @@ $quantidadeTotal = 0;
 $maiorFaturamento = 0;
 $produtoMaiorFaturamento = "";
 
+// 4. Percorrer os produtos
+foreach ($produtos as $produto) {
+    $nome = $produto['nome'];
+    $preco = $produto['preco'];
+    $quantidade = $produto['quantidade'];
 
+    // Calcular faturamento individual
+    $faturamento = calcularFaturamento($preco, $quantidade);
+
+    // Acumular os totais
+    $faturamentoTotal += $faturamento;
+    $quantidadeTotal += $quantidade;
+
+    // Verificar o maior faturamento
+    if ($faturamento > $maiorFaturamento) {
+        $maiorFaturamento = $faturamento;
+        $produtoMaiorFaturamento = $nome;
+    }
+
+
+
+}
 ?>
