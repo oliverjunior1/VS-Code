@@ -1,11 +1,92 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exercicio 27</title>
+    <title>Cursos de Programação</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 30px;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .cartao {
+            background-color: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .cartao h2 {
+            color: #333;
+        }
+        .cartao p {
+            color: #666;
+        }
+        .botao {
+            display: inline-block;
+            background-color: #0078d4;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .botao:hover {
+            background-color: #005a9e;
+        }
+    </style>
 </head>
 <body>
-    
+    <!-- Título principal -->
+    <h1>Cursos de Programação</h1>
+    <!-- Contêiner dos cartões -->
+    <div class="container">
+        <!-- Cartão Python -->
+        <div class="cartao">
+            <h2>Python</h2>
+            <p>
+                Aprenda Python, uma linguagem utilizada
+                em inteligência artificial, automação
+                e análise de dados.
+            </p>
+            <a href="https://www.python.org/"
+               class="botao" target="_blank" rel="noopener noreferrer">
+                Saiba mais
+            </a>
+        </div>
+        <!-- Cartão Java -->
+        <div class="cartao">
+            <h2>Java</h2>
+            <p>
+                Aprenda Java, uma linguagem utilizada
+                no desenvolvimento de aplicações
+                empresariais e sistemas robustos.
+            </p>
+            <a href="https://dev.java/"
+               class="botao" target="_blank" rel="noopener noreferrer">
+                Saiba mais
+            </a>
+        </div>
+        <!-- Cartão JavaScript -->
+        <div class="cartao">
+            <h2>JavaScript</h2>
+            <p>
+                Aprenda JavaScript, uma linguagem
+                utilizada para criar páginas web
+                dinâmicas e interativas.
+            </p>
+            <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+               class="botao" target="_blank" rel="noopener noreferrer">
+                Saiba mais
+            </a>
+        </div>
+    </div>
 </body>
 </html>
